@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConnectedApp xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Toallas Web App QA Test</label>
+    <oauthConfig>
+        <callbackUrl>http://localhost:5173/callback</callbackUrl>
+        <scopes>Full</scopes>
+        <scopes>RefreshToken</scopes>
+        <scopes>OfflineAccess</scopes>
+    </oauthConfig>
+    <contactEmail>ahinojok@resourceful-shark-smwdoj.com</contactEmail>
+    <description>App web para gestión de ventas de toallas - QA Testing</description>
+</ConnectedApp>

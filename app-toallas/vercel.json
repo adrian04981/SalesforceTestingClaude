@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/**/*.ts",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "dist"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ],
+  "env": {
+    "VITE_SALESFORCE_CLIENT_ID": "@salesforce_client_id",
+    "VITE_SALESFORCE_INSTANCE_URL": "@salesforce_instance_url",
+    "VITE_REDIRECT_URI": "@salesforce_redirect_uri",
+    "SALESFORCE_CLIENT_SECRET": "@salesforce_client_secret"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "https://developer.salesforce.com/meta/sfdx_project_schema.json",
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true
+    }
+  ],
+  "name": "toallas-web-app",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "68.0"
+}

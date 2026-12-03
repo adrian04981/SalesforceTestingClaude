@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -Command \"$d = Join-Path $env:CLAUDE_PROJECT_DIR 'inbox'; $n = @(Get-ChildItem $d -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -ne 'README.md' }).Count; if ($n -gt 0) { Write-Output \\\"[Equipo Salesforce] Hay $n documento(s) nuevos en inbox/. Sugiere al usuario ejecutar /ingerir para incorporarlos a knowledge/.\\\" }\""
+          }
+        ]
+      }
+    ]
+  }
+}
